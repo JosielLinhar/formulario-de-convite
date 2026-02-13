@@ -1,0 +1,39 @@
+#app {
+  display: grid;
+  grid-template-columns: 32.8% 67.2%;
+  height: 100vh;
+
+  overflow: hidden;
+  padding: 1.25rem;
+  gap: 1.25rem;
+}
+
+aside {
+  .aside-container > header {
+    background-image: url(../assets/Background.png);
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: calc(100vh - 2.5rem);
+    border-radius: 12px;
+    padding: 32px;
+
+    & img {
+      width: 45.85px;
+      height: 48px;
+    }
+
+    & > h2 {
+      font: var(--text-logo);
+      color: var(--pink);
+      margin-top: 16px;
+    }
+
+    & > p {
+      font: var(--text-body-md);
+      color: var(--text-color-heading);
+      font-weight: 300;
+      margin-top: 4px;
+    }
+  }
+}
