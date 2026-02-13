@@ -44,3 +44,31 @@
   --text-body-sm: 600 0.875rem var(--font-open-sans);
   --text-body-xs: 600 0.75rem var(--font-open-sans);
 }
+
+body {
+  color: var(--text-color-body);
+  font: var(--font-open-sans);
+  background-color: var(--shape-background);
+}
+
+h1,
+h2 {
+  color: var(--text-color-heading);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.flex {
+  display: flex;
+}
+
+.flex-1 {
+  flex: 1;
+}
+
+.flex-2 {
+  flex: 2;
+}
