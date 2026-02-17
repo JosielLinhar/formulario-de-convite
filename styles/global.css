@@ -46,6 +46,7 @@
 }
 
 body {
+  overflow: hidden;
   color: var(--text-color-body);
   font: var(--font-open-sans);
   background-color: var(--shape-background);
