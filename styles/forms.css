@@ -1,3 +1,5 @@
+@import url(fields/index.css);
+
 form {
   margin-top: 2.5rem;
 }
@@ -6,6 +8,10 @@ fieldset {
   border: none;
   display: grid;
   gap: 3rem;
+}
+
+legend {
+  margin-bottom: 1.5rem;
 }
 
 legend > img {
