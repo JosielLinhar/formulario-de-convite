@@ -1,0 +1,28 @@
+button {
+  width: 11rem;
+  height: 3rem;
+
+  background-color: var(--brand-dark);
+
+  border: 0;
+  border-radius: 0.5rem;
+  outline: 0;
+
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: var(--brand-mid);
+}
+
+.actions-wrapper {
+  justify-content: right;
+
+  & .flex {
+    font: var(--text-body-md);
+    color: var(--text-color-heading);
+  }
+}

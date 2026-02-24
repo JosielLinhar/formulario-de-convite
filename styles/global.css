@@ -77,3 +77,14 @@ img {
 .flex-2 {
   flex: 2;
 }
+
+.divider {
+  height: 1px;
+  max-width: 100%;
+  background-color: var(--input-stroke);
+}
+
+a {
+  text-decoration: underline;
+  color: var(--brand-light);
+}
